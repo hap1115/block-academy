@@ -27,5 +27,13 @@ test('回路を配置して信号の変化と真理値表を試す',async({page}
 
 test('開発版では検証待ちの状態を明示する',async({page})=>{
   await page.goto('./#/');
-  await expect(page.getByText(/公開される問題はMinecraft Educationで実機確認したものだけです/)).toBeVisible();
+  await expect(page.getByText(/Minecraft Educationで実機確認した問題だけを公開します/)).toBeVisible();
+});
+
+test('コース一覧から章を開ける',async({page})=>{
+  await page.goto('./#/');
+  await page.getByRole('link',{name:'コースを見る'}).click();
+  await expect(page.getByRole('heading',{name:'Block Master',exact:true})).toBeVisible();
+  await page.getByRole('link',{name:/01 基本ブロック/}).click();
+  await expect(page.getByText('砂は、下の支えがなくなると落ちる。')).toBeVisible();
 });
