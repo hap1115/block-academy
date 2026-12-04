@@ -15,7 +15,7 @@
     ],
     "explanation": "OR は少なくとも片方の入力がONで出力ON。実際の回路配置は別途確認する。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "AとBは独立した二値入力とする"
     ],
     "tags": [
       "論理",
@@ -30,6 +30,7 @@
         "https://education.minecraft.net/en-us/lessons/redstone-basics"
       ],
       "evidence": null
-    }
+    },
+    "practicalUse": "複数のスイッチで照明をつける条件を設計する。"
   }
 ]

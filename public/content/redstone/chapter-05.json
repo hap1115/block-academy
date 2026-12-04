@@ -34,7 +34,7 @@
     ],
     "explanation": "リピーターの向きと遅延を切り替えて確認する。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "向きと遅延を設定する"
     ],
     "tags": [
       "リピーター",
@@ -49,6 +49,7 @@
         "https://education.minecraft.net/en-us/lessons/redstone-basics"
       ],
       "evidence": null
-    }
+    },
+    "practicalUse": "扉の作動順序を調整する。"
   }
 ]

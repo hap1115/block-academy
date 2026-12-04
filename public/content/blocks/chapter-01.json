@@ -24,7 +24,7 @@
     ],
     "explanation": "砂の落下は足場を取り除く演習で確認する。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "砂の真下に空間ができる"
     ],
     "tags": [
       "重力"
@@ -34,11 +34,10 @@
       "status": "pending",
       "gameVersion": null,
       "verifiedAt": null,
-      "sources": [
-        "https://education.minecraft.net/en-us/lessons/redstone-basics"
-      ],
+      "sources": [],
       "evidence": null
-    }
+    },
+    "practicalUse": "落下する砂を使ったゲートの安全確認。"
   },
   {
     "id": "BLOCK-01-002",
@@ -75,7 +74,7 @@
     ],
     "explanation": "描いた図は模式図。実機で同じ配置を試してから公開する。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "模式図はゲームの画面ではない"
     ],
     "tags": [
       "重力",
@@ -86,11 +85,10 @@
       "status": "pending",
       "gameVersion": null,
       "verifiedAt": null,
-      "sources": [
-        "https://education.minecraft.net/en-us/lessons/redstone-basics"
-      ],
+      "sources": [],
       "evidence": null
     },
-    "image": "assets/diagram-sand.svg"
+    "image": "assets/diagram-sand.svg",
+    "practicalUse": "支えを外す授業で落下を予測する。"
   }
 ]

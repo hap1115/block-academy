@@ -5,6 +5,7 @@ import { emptyState, key, sampleCircuit, settle, step, truthTable, type CircuitC
 import { validateQuestions } from '../src/types/content';
 import draft from '../public/content/redstone/chapter-10.json';
 import truth from '../public/content/redstone/chapter-08.json';
+import blockChoices from '../public/content/blocks/chapter-03.json';
 
 describe('教材を採点する',()=>{
   it('配置は座標とブロックの両方を照合する',()=>{
@@ -20,6 +21,13 @@ describe('教材を採点する',()=>{
   it('実機検証の証跡を欠いた公開問題を拒否する',()=>{
     const altered={...draft[0],verification:{...draft[0].verification,status:'verified'}};
     expect(()=>validateQuestions([altered],'redstone',10)).toThrow('実機検証');
+  });
+  it('四択と複数選択を別々に採点する',()=>{
+    const [single,multiple]=validateQuestions(blockChoices,'blocks',3);
+    expect(grade(single,{selected:['1']})).toBe(true);
+    expect(grade(single,{selected:['1','2']})).toBe(false);
+    expect(grade(multiple,{selected:['4','1','2']})).toBe(true);
+    expect(grade(multiple,{selected:['1','2']})).toBe(false);
   });
 });
 describe('回路の簡易モデル',()=>{

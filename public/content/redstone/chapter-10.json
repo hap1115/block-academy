@@ -11,7 +11,7 @@
     "correctAnswers": [],
     "explanation": "レバーからランプまで２マスの経路を作る。Minecraft実機の動力供給には追加の配置条件がある。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "指定された平面上の簡易モデルを使う"
     ],
     "tags": [
       "配置",
@@ -54,6 +54,7 @@
           "kind": "dust"
         }
       ]
-    }
+    },
+    "practicalUse": "配線ミスを見つける練習をする。"
   }
 ]

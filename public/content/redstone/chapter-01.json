@@ -24,7 +24,7 @@
     ],
     "explanation": "レバーのON/OFFを切り替え、ランプで確認する。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "レバーと信号を受ける装置をつなぐ"
     ],
     "tags": [
       "レバー",
@@ -39,6 +39,7 @@
         "https://education.minecraft.net/en-us/lessons/redstone-basics"
       ],
       "evidence": null
-    }
+    },
+    "practicalUse": "部屋の明かりをON/OFFする。"
   }
 ]

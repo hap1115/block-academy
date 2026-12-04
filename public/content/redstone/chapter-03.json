@@ -34,7 +34,7 @@
     ],
     "explanation": "モデルでは15−1−1=13。実際の接続形状による違いは実機で確認する。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "設問に記した学習用モデルの減衰則を使う"
     ],
     "tags": [
       "信号強度",
@@ -49,6 +49,7 @@
         "https://education.minecraft.net/en-us/lessons/redstone-basics"
       ],
       "evidence": null
-    }
+    },
+    "practicalUse": "信号距離の見積もりを練習する。"
   }
 ]

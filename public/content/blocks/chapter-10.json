@@ -34,7 +34,7 @@
     ],
     "explanation": "黒曜石は爆発耐性を利用する設計に向く。条件によって破壊の可否は異なる。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "通常の爆発に耐える壁を想定する"
     ],
     "tags": [
       "爆発",
@@ -45,10 +45,9 @@
       "status": "pending",
       "gameVersion": null,
       "verifiedAt": null,
-      "sources": [
-        "https://education.minecraft.net/en-us/lessons/redstone-basics"
-      ],
+      "sources": [],
       "evidence": null
-    }
+    },
+    "practicalUse": "壊れにくい構造の素材を選ぶ。"
   }
 ]

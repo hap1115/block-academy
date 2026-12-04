@@ -34,7 +34,7 @@
     ],
     "explanation": "信号経路と接続条件を確認する。実機の細部は簡易回路図では省略する。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "信号経路がまったくない"
     ],
     "tags": [
       "接続",
@@ -49,6 +49,7 @@
         "https://education.minecraft.net/en-us/lessons/redstone-basics"
       ],
       "evidence": null
-    }
+    },
+    "practicalUse": "動かない照明回路の原因を調べる。"
   }
 ]

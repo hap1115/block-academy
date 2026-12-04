@@ -12,6 +12,7 @@ export const questionSchema = z.object({
   options: z.array(z.object({ id: z.string().min(1), text: z.string().min(1), reason: z.string().min(1) })).default([]),
   correctAnswers: z.array(z.string()).default([]),
   explanation: z.string().min(5),
+  practicalUse: z.string().min(5),
   conditions: z.array(z.string()).default([]),
   tags: z.array(z.string()).min(1),
   edition: z.literal('education'),

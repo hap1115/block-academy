@@ -34,7 +34,7 @@
     ],
     "explanation": "スポンジの吸水特性を確認する。範囲には制約がある。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "水が入った部屋の作業を想定する"
     ],
     "tags": [
       "水",
@@ -45,10 +45,9 @@
       "status": "pending",
       "gameVersion": null,
       "verifiedAt": null,
-      "sources": [
-        "https://education.minecraft.net/en-us/lessons/redstone-basics"
-      ],
+      "sources": [],
       "evidence": null
-    }
+    },
+    "practicalUse": "水を取り除いて水中建築を進める。"
   }
 ]

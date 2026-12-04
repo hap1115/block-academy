@@ -24,7 +24,7 @@
     ],
     "explanation": "ハチミツブロックの側面に接する落下路を想定した模式配置。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "落下路の側面に接する位置を選ぶ"
     ],
     "tags": [
       "配置",
@@ -35,9 +35,7 @@
       "status": "pending",
       "gameVersion": null,
       "verifiedAt": null,
-      "sources": [
-        "https://education.minecraft.net/en-us/lessons/redstone-basics"
-      ],
+      "sources": [],
       "evidence": null
     },
     "grid": {
@@ -61,6 +59,7 @@
         }
       ],
       "required": []
-    }
+    },
+    "practicalUse": "ゆっくり落ちる通路を設計する。"
   }
 ]

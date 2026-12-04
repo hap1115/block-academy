@@ -34,7 +34,7 @@
     ],
     "explanation": "スライムブロックの反発を使う。スニークなどの条件を確認する。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "着地時にスニークしていない"
     ],
     "tags": [
       "反発",
@@ -45,11 +45,10 @@
       "status": "pending",
       "gameVersion": null,
       "verifiedAt": null,
-      "sources": [
-        "https://education.minecraft.net/en-us/lessons/redstone-basics"
-      ],
+      "sources": [],
       "evidence": null
-    }
+    },
+    "practicalUse": "弾むアスレチックの着地点を選ぶ。"
   },
   {
     "id": "BLOCK-03-002",
@@ -88,7 +87,7 @@
     ],
     "explanation": "移動速度、落下、着地の違いを分けて観察する。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "各ブロックに触れる向きを分けて比較する"
     ],
     "tags": [
       "移動",
@@ -99,10 +98,9 @@
       "status": "pending",
       "gameVersion": null,
       "verifiedAt": null,
-      "sources": [
-        "https://education.minecraft.net/en-us/lessons/redstone-basics"
-      ],
+      "sources": [],
       "evidence": null
-    }
+    },
+    "practicalUse": "移動コースの床と壁を設計する。"
   }
 ]

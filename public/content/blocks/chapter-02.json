@@ -34,7 +34,7 @@
     ],
     "explanation": "支えがなくなった砂は落下する。周囲の条件を固定して確認する。",
     "conditions": [
-      "Minecraft Educationで実機確認待ち"
+      "砂の真下の支えを取り除く"
     ],
     "tags": [
       "重力"
@@ -44,10 +44,9 @@
       "status": "pending",
       "gameVersion": null,
       "verifiedAt": null,
-      "sources": [
-        "https://education.minecraft.net/en-us/lessons/redstone-basics"
-      ],
+      "sources": [],
       "evidence": null
-    }
+    },
+    "practicalUse": "重力を利用した仕掛けの動作を予測する。"
   }
 ]
