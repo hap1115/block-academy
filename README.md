@@ -20,4 +20,6 @@ npm run check
 
 各問題の確認後、JSONの `verification` に使用したMinecraft Educationのバージョン、日付、根拠と `verified` を記入してレビューを受けてください。ブラウザ保存の学習記録は端末ごとに独立しています。設定画面でJSONをバックアップできます。
 
+実機確認を依頼する場合は [実機確認要請書](docs/DEVICE_VERIFICATION_REQUEST.md) を渡し、結果は [記録ガイド・Codex引継ぎ](docs/DEVICE_RESULT_GUIDE.md) に沿って報告してください。実機でのPASS判定だけでは問題を自動公開しません。
+
 このサイトは非公式教材であり、Mojang・Microsoftの承認や提携を受けていません。
