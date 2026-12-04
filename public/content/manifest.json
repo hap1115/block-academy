@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "courses": [
+    {
+      "id": "blocks",
+      "name": "Block Master",
+      "kicker": "世界をつくる素材の学び",
+      "chapters": [
+        {
+          "id": 1,
+          "title": "基本ブロック・材質・硬さ",
+          "target": 25,
+          "file": "chapter-01.json"
+        },
+        {
+          "id": 2,
+          "title": "重力・落下・物理特性",
+          "target": 25,
+          "file": "chapter-02.json"
+        },
+        {
+          "id": 3,
+          "title": "移動速度・摩擦・反発",
+          "target": 25,
+          "file": "chapter-03.json"
+        },
+        {
+          "id": 4,
+          "title": "水・溶岩・液体の挙動",
+          "target": 25,
+          "file": "chapter-04.json"
+        },
+        {
+          "id": 5,
+          "title": "光源・明るさ・透過性",
+          "target": 25,
+          "file": "chapter-05.json"
+        },
+        {
+          "id": 6,
+          "title": "植物・農業・成長条件",
+          "target": 25,
+          "file": "chapter-06.json"
+        },
+        {
+          "id": 7,
+          "title": "建築・設置条件・方向",
+          "target": 25,
+          "file": "chapter-07.json"
+        },
+        {
+          "id": 8,
+          "title": "収納・加工・アイテム輸送",
+          "target": 25,
+          "file": "chapter-08.json"
+        },
+        {
+          "id": 9,
+          "title": "音楽・音響・効果音",
+          "target": 25,
+          "file": "chapter-09.json"
+        },
+        {
+          "id": 10,
+          "title": "爆発耐性・耐久性",
+          "target": 25,
+          "file": "chapter-10.json"
+        },
+        {
+          "id": 11,
+          "title": "特殊ブロック・教育版固有機能",
+          "target": 25,
+          "file": "chapter-11.json"
+        },
+        {
+          "id": 12,
+          "title": "総合応用・ワールド制作",
+          "target": 25,
+          "file": "chapter-12.json"
+        }
+      ]
+    },
+    {
+      "id": "redstone",
+      "name": "Redstone Lab",
+      "kicker": "動きを設計する回路の学び",
+      "chapters": [
+        {
+          "id": 1,
+          "title": "レッドストーン関連ブロック",
+          "target": 20,
+          "file": "chapter-01.json"
+        },
+        {
+          "id": 2,
+          "title": "信号の基本・接続条件",
+          "target": 20,
+          "file": "chapter-02.json"
+        },
+        {
+          "id": 3,
+          "title": "信号強度・減衰・伝達距離",
+          "target": 20,
+          "file": "chapter-03.json"
+        },
+        {
+          "id": 4,
+          "title": "動力源・ブロックへの動力供給",
+          "target": 20,
+          "file": "chapter-04.json"
+        },
+        {
+          "id": 5,
+          "title": "リピーター・遅延・ロック",
+          "target": 20,
+          "file": "chapter-05.json"
+        },
+        {
+          "id": 6,
+          "title": "コンパレーター・比較・減算",
+          "target": 20,
+          "file": "chapter-06.json"
+        },
+        {
+          "id": 7,
+          "title": "ピストン・オブザーバー・機構",
+          "target": 20,
+          "file": "chapter-07.json"
+        },
+        {
+          "id": 8,
+          "title": "NOT・AND・OR回路",
+          "target": 20,
+          "file": "chapter-08.json"
+        },
+        {
+          "id": 9,
+          "title": "XOR・NAND・NOR・複合回路",
+          "target": 20,
+          "file": "chapter-09.json"
+        },
+        {
+          "id": 10,
+          "title": "時間制御・応用・デバッグ",
+          "target": 20,
+          "file": "chapter-10.json"
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "sand",
+      "name": "砂",
+      "glyph": "▦",
+      "topic": "重力・落下",
+      "detail": "支えがなくなると落下するブロック。",
+      "use": "落下式の扉や仕掛けの検討に。",
+      "source": "https://education.minecraft.net/en-us/lessons/redstone-basics",
+      "verification": "reference_only"
+    },
+    {
+      "id": "slime",
+      "name": "スライムブロック",
+      "glyph": "▣",
+      "topic": "反発",
+      "detail": "着地時の反発が特徴。条件によって挙動が変わる。",
+      "use": "跳ねるアスレチックに。",
+      "source": "https://education.minecraft.net/en-us/lessons/redstone-basics",
+      "verification": "reference_only"
+    },
+    {
+      "id": "blue-ice",
+      "name": "青氷",
+      "glyph": "◇",
+      "topic": "滑り",
+      "detail": "滑りやすい路面として利用できる。",
+      "use": "移動コースの床材候補に。",
+      "source": "https://education.minecraft.net/en-us/lessons/redstone-basics",
+      "verification": "reference_only"
+    },
+    {
+      "id": "sponge",
+      "name": "スポンジ",
+      "glyph": "▧",
+      "topic": "吸水",
+      "detail": "周囲の水を吸い取る用途で使う。",
+      "use": "水を取り除く教材に。",
+      "source": "https://education.minecraft.net/en-us/lessons/redstone-basics",
+      "verification": "reference_only"
+    },
+    {
+      "id": "honey",
+      "name": "ハチミツブロック",
+      "glyph": "▤",
+      "topic": "移動制御",
+      "detail": "側面に触れながら落下すると速度を抑える。",
+      "use": "ゆっくり落ちる仕掛けに。",
+      "source": "https://education.minecraft.net/en-us/lessons/redstone-basics",
+      "verification": "reference_only"
+    },
+    {
+      "id": "obsidian",
+      "name": "黒曜石",
+      "glyph": "◆",
+      "topic": "耐爆発",
+      "detail": "爆発で壊れにくいブロック。",
+      "use": "壊れにくい構造の候補に。",
+      "source": "https://education.minecraft.net/en-us/lessons/redstone-basics",
+      "verification": "reference_only"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "RED-10-001",
+    "revision": 1,
+    "course": "redstone",
+    "chapter": 10,
+    "type": "block_placement",
+    "difficulty": 2,
+    "question": "模式図でレバー(左)とランプ(右)をつなぐよう、間の２マスにダストを配置する。",
+    "options": [],
+    "correctAnswers": [],
+    "explanation": "レバーからランプまで２マスの経路を作る。Minecraft実機の動力供給には追加の配置条件がある。",
+    "conditions": [
+      "Minecraft Educationで実機確認待ち"
+    ],
+    "tags": [
+      "配置",
+      "信号"
+    ],
+    "edition": "education",
+    "verification": {
+      "status": "pending",
+      "gameVersion": null,
+      "verifiedAt": null,
+      "sources": [
+        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+      ],
+      "evidence": null
+    },
+    "grid": {
+      "width": 4,
+      "height": 1,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "kind": "lever"
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "kind": "lamp"
+        }
+      ],
+      "required": [
+        {
+          "x": 1,
+          "y": 0,
+          "kind": "dust"
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "kind": "dust"
+        }
+      ]
+    }
+  }
+]

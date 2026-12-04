@@ -1,0 +1,54 @@
+[
+  {
+    "id": "RED-03-001",
+    "revision": 1,
+    "course": "redstone",
+    "chapter": 3,
+    "type": "prediction",
+    "difficulty": 2,
+    "question": "モデル上のダストを１マス進むたびに強度が１下がるとき、強度15から２マス後は？",
+    "options": [
+      {
+        "id": "1",
+        "text": "13",
+        "reason": "15−2=13。"
+      },
+      {
+        "id": "2",
+        "text": "15",
+        "reason": "このモデルは距離で減衰する。"
+      },
+      {
+        "id": "3",
+        "text": "２",
+        "reason": "距離と信号強度を混同している。"
+      },
+      {
+        "id": "4",
+        "text": "０",
+        "reason": "２マスでは０にならない。"
+      }
+    ],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "モデルでは15−1−1=13。実際の接続形状による違いは実機で確認する。",
+    "conditions": [
+      "Minecraft Educationで実機確認待ち"
+    ],
+    "tags": [
+      "信号強度",
+      "モデル"
+    ],
+    "edition": "education",
+    "verification": {
+      "status": "pending",
+      "gameVersion": null,
+      "verifiedAt": null,
+      "sources": [
+        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+      ],
+      "evidence": null
+    }
+  }
+]

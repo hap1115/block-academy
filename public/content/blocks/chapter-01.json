@@ -1,0 +1,96 @@
+[
+  {
+    "id": "BLOCK-01-001",
+    "revision": 1,
+    "course": "blocks",
+    "chapter": 1,
+    "type": "true_false",
+    "difficulty": 2,
+    "question": "砂は、下の支えがなくなると落ちる。",
+    "options": [
+      {
+        "id": "1",
+        "text": "○",
+        "reason": "砂の落下特性に合う。"
+      },
+      {
+        "id": "2",
+        "text": "×",
+        "reason": "支えを失った砂は落下するため、誤り。"
+      }
+    ],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "砂の落下は足場を取り除く演習で確認する。",
+    "conditions": [
+      "Minecraft Educationで実機確認待ち"
+    ],
+    "tags": [
+      "重力"
+    ],
+    "edition": "education",
+    "verification": {
+      "status": "pending",
+      "gameVersion": null,
+      "verifiedAt": null,
+      "sources": [
+        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+      ],
+      "evidence": null
+    }
+  },
+  {
+    "id": "BLOCK-01-002",
+    "revision": 1,
+    "course": "blocks",
+    "chapter": 1,
+    "type": "image_identification",
+    "difficulty": 2,
+    "question": "模式図で、支えを外すと落下する候補はどれ？",
+    "options": [
+      {
+        "id": "1",
+        "text": "砂",
+        "reason": "落下するブロック。"
+      },
+      {
+        "id": "2",
+        "text": "石",
+        "reason": "通常は重力で落下しない。"
+      },
+      {
+        "id": "3",
+        "text": "木材",
+        "reason": "通常は重力で落下しない。"
+      },
+      {
+        "id": "4",
+        "text": "ガラス",
+        "reason": "通常は重力で落下しない。"
+      }
+    ],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "描いた図は模式図。実機で同じ配置を試してから公開する。",
+    "conditions": [
+      "Minecraft Educationで実機確認待ち"
+    ],
+    "tags": [
+      "重力",
+      "図解"
+    ],
+    "edition": "education",
+    "verification": {
+      "status": "pending",
+      "gameVersion": null,
+      "verifiedAt": null,
+      "sources": [
+        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+      ],
+      "evidence": null
+    },
+    "image": "assets/diagram-sand.svg"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "RED-01-001",
+    "revision": 1,
+    "course": "redstone",
+    "chapter": 1,
+    "type": "true_false",
+    "difficulty": 2,
+    "question": "レバーは、切り替えて信号を出す動力源として利用できる。",
+    "options": [
+      {
+        "id": "1",
+        "text": "○",
+        "reason": "レバーでON/OFFを切り替えられる。"
+      },
+      {
+        "id": "2",
+        "text": "×",
+        "reason": "レバーは動力源として使える。"
+      }
+    ],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "レバーのON/OFFを切り替え、ランプで確認する。",
+    "conditions": [
+      "Minecraft Educationで実機確認待ち"
+    ],
+    "tags": [
+      "レバー",
+      "動力源"
+    ],
+    "edition": "education",
+    "verification": {
+      "status": "pending",
+      "gameVersion": null,
+      "verifiedAt": null,
+      "sources": [
+        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+      ],
+      "evidence": null
+    }
+  }
+]

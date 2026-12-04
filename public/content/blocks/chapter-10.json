@@ -1,0 +1,54 @@
+[
+  {
+    "id": "BLOCK-10-001",
+    "revision": 1,
+    "course": "blocks",
+    "chapter": 10,
+    "type": "single_choice",
+    "difficulty": 2,
+    "question": "爆発に強い壁の素材として選びたいブロックは？",
+    "options": [
+      {
+        "id": "1",
+        "text": "黒曜石",
+        "reason": "高い爆発耐性をもつ。"
+      },
+      {
+        "id": "2",
+        "text": "砂",
+        "reason": "この目的では弱い。"
+      },
+      {
+        "id": "3",
+        "text": "ガラス",
+        "reason": "この目的では弱い。"
+      },
+      {
+        "id": "4",
+        "text": "羊毛",
+        "reason": "この目的では弱い。"
+      }
+    ],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "黒曜石は爆発耐性を利用する設計に向く。条件によって破壊の可否は異なる。",
+    "conditions": [
+      "Minecraft Educationで実機確認待ち"
+    ],
+    "tags": [
+      "爆発",
+      "耐久"
+    ],
+    "edition": "education",
+    "verification": {
+      "status": "pending",
+      "gameVersion": null,
+      "verifiedAt": null,
+      "sources": [
+        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+      ],
+      "evidence": null
+    }
+  }
+]

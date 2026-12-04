@@ -1,0 +1,35 @@
+[
+  {
+    "id": "RED-08-001",
+    "revision": 1,
+    "course": "redstone",
+    "chapter": 8,
+    "type": "truth_table",
+    "difficulty": 2,
+    "question": "２つの入力 A・B のどちらかが ON なら出力 ON になる OR の真理値表を完成させる。",
+    "options": [],
+    "correctAnswers": [
+      "01",
+      "10",
+      "11"
+    ],
+    "explanation": "OR は少なくとも片方の入力がONで出力ON。実際の回路配置は別途確認する。",
+    "conditions": [
+      "Minecraft Educationで実機確認待ち"
+    ],
+    "tags": [
+      "論理",
+      "OR"
+    ],
+    "edition": "education",
+    "verification": {
+      "status": "pending",
+      "gameVersion": null,
+      "verifiedAt": null,
+      "sources": [
+        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+      ],
+      "evidence": null
+    }
+  }
+]

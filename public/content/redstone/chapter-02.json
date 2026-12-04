@@ -1,0 +1,54 @@
+[
+  {
+    "id": "RED-02-001",
+    "revision": 1,
+    "course": "redstone",
+    "chapter": 2,
+    "type": "debugging",
+    "difficulty": 2,
+    "question": "レバーとランプを離して置き、つながる経路がない。点灯させるには？",
+    "options": [
+      {
+        "id": "1",
+        "text": "信号を伝える経路を設ける",
+        "reason": "レバーからランプまで経路が必要。"
+      },
+      {
+        "id": "2",
+        "text": "ランプの色だけ変える",
+        "reason": "信号の経路は変わらない。"
+      },
+      {
+        "id": "3",
+        "text": "レバーを削除する",
+        "reason": "動力源が失われる。"
+      },
+      {
+        "id": "4",
+        "text": "時間だけ待つ",
+        "reason": "経路は自然にはできない。"
+      }
+    ],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "信号経路と接続条件を確認する。実機の細部は簡易回路図では省略する。",
+    "conditions": [
+      "Minecraft Educationで実機確認待ち"
+    ],
+    "tags": [
+      "接続",
+      "デバッグ"
+    ],
+    "edition": "education",
+    "verification": {
+      "status": "pending",
+      "gameVersion": null,
+      "verifiedAt": null,
+      "sources": [
+        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+      ],
+      "evidence": null
+    }
+  }
+]

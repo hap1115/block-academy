@@ -1,0 +1,54 @@
+[
+  {
+    "id": "RED-05-001",
+    "revision": 1,
+    "course": "redstone",
+    "chapter": 5,
+    "type": "single_choice",
+    "difficulty": 2,
+    "question": "信号を一定時間遅らせる部品として使う候補は？",
+    "options": [
+      {
+        "id": "1",
+        "text": "リピーター",
+        "reason": "向きと遅延を設定して使う。"
+      },
+      {
+        "id": "2",
+        "text": "ガラス",
+        "reason": "遅延部品ではない。"
+      },
+      {
+        "id": "3",
+        "text": "スポンジ",
+        "reason": "吸水の用途。"
+      },
+      {
+        "id": "4",
+        "text": "本棚",
+        "reason": "信号遅延の用途ではない。"
+      }
+    ],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "リピーターの向きと遅延を切り替えて確認する。",
+    "conditions": [
+      "Minecraft Educationで実機確認待ち"
+    ],
+    "tags": [
+      "リピーター",
+      "遅延"
+    ],
+    "edition": "education",
+    "verification": {
+      "status": "pending",
+      "gameVersion": null,
+      "verifiedAt": null,
+      "sources": [
+        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+      ],
+      "evidence": null
+    }
+  }
+]

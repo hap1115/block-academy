@@ -1,0 +1,53 @@
+[
+  {
+    "id": "BLOCK-02-001",
+    "revision": 1,
+    "course": "blocks",
+    "chapter": 2,
+    "type": "prediction",
+    "difficulty": 2,
+    "question": "砂の真下のブロックを壊した直後、砂はどうなる？",
+    "options": [
+      {
+        "id": "1",
+        "text": "落下を始める",
+        "reason": "砂に支えがない場合の挙動。"
+      },
+      {
+        "id": "2",
+        "text": "必ず浮いたまま",
+        "reason": "支えがなくなると落下する。"
+      },
+      {
+        "id": "3",
+        "text": "水に変わる",
+        "reason": "砂は水に変わらない。"
+      },
+      {
+        "id": "4",
+        "text": "明るく光る",
+        "reason": "砂は光源ではない。"
+      }
+    ],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "支えがなくなった砂は落下する。周囲の条件を固定して確認する。",
+    "conditions": [
+      "Minecraft Educationで実機確認待ち"
+    ],
+    "tags": [
+      "重力"
+    ],
+    "edition": "education",
+    "verification": {
+      "status": "pending",
+      "gameVersion": null,
+      "verifiedAt": null,
+      "sources": [
+        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+      ],
+      "evidence": null
+    }
+  }
+]

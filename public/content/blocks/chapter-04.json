@@ -1,0 +1,54 @@
+[
+  {
+    "id": "BLOCK-04-001",
+    "revision": 1,
+    "course": "blocks",
+    "chapter": 4,
+    "type": "application",
+    "difficulty": 2,
+    "question": "水が入り込んだ小部屋の水を取り除く作業で使う候補は？",
+    "options": [
+      {
+        "id": "1",
+        "text": "スポンジ",
+        "reason": "水を吸い取る用途。"
+      },
+      {
+        "id": "2",
+        "text": "青氷",
+        "reason": "水除去の用途にはならない。"
+      },
+      {
+        "id": "3",
+        "text": "砂",
+        "reason": "水除去の主目的ではない。"
+      },
+      {
+        "id": "4",
+        "text": "スライムブロック",
+        "reason": "水を吸収しない。"
+      }
+    ],
+    "correctAnswers": [
+      "1"
+    ],
+    "explanation": "スポンジの吸水特性を確認する。範囲には制約がある。",
+    "conditions": [
+      "Minecraft Educationで実機確認待ち"
+    ],
+    "tags": [
+      "水",
+      "吸水"
+    ],
+    "edition": "education",
+    "verification": {
+      "status": "pending",
+      "gameVersion": null,
+      "verifiedAt": null,
+      "sources": [
+        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+      ],
+      "evidence": null
+    }
+  }
+]
