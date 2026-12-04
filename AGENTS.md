@@ -7,3 +7,4 @@
 - Treat the circuit simulator as a teaching model; label simplifications, never claim full parity with the game.
 - Keep browser-local learning data compatible; migrate records rather than deleting old data. Changes require content validation, typecheck, tests, build and interactive QA where possible.
 - Keep CHANGELOG.md and docs current. Do not ship inert controls or copyrighted game textures.
+- When incorporating game observations, read `docs/DEVICE_VERIFICATION_REQUEST.md` and `docs/DEVICE_RESULT_GUIDE.md`. Distinguish the tester's PASS from the decision to publish. Never fabricate game versions, sources or evidence.
