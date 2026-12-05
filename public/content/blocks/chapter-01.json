@@ -31,22 +31,24 @@
     ],
     "edition": "education",
     "verification": {
-      "status": "pending",
-      "gameVersion": null,
-      "verifiedAt": null,
-      "sources": [],
-      "evidence": null
+      "status": "verified",
+      "gameVersion": "Minecraft Education 1.26.33 (1.26.33.0)",
+      "verifiedAt": "2026-12-05",
+      "sources": [
+        "https://www.minecraft.net/en-us/article/block-week-sand"
+      ],
+      "evidence": "docs/DEVICE_RESULT_REVIEW_20261205.md: 既存の平坦ワールドで砂(100,65,100)の下の支え(100,64,100)を/setblockでairに変更し、砂が床上(100,64,100)へ落下したとの実機報告。独立した画像・動画は未保存。"
     },
     "practicalUse": "落下する砂を使ったゲートの安全確認。"
   },
   {
     "id": "BLOCK-01-002",
-    "revision": 1,
+    "revision": 2,
     "course": "blocks",
     "chapter": 1,
     "type": "image_identification",
     "difficulty": 2,
-    "question": "模式図で、支えを外すと落下する候補はどれ？",
+    "question": "図の４種類のブロックを同じ高さに置いたとき、下の支えを外すと落下するのはどれ？",
     "options": [
       {
         "id": "1",
@@ -60,7 +62,7 @@
       },
       {
         "id": "3",
-        "text": "木材",
+        "text": "オークの板材",
         "reason": "通常は重力で落下しない。"
       },
       {
@@ -72,9 +74,10 @@
     "correctAnswers": [
       "1"
     ],
-    "explanation": "描いた図は模式図。実機で同じ配置を試してから公開する。",
+    "explanation": "同じ高さで比較すると、砂は支えを失って落下し、石・木材・ガラスはその高さに残った。図は名称を示す独自の模式図で、ゲーム画面ではない。",
     "conditions": [
-      "模式図はゲームの画面ではない"
+      "図の４候補をそれぞれ同じ高さに置き、下の支えを外す",
+      "図はゲーム画面ではなく、ブロック名を示す模式図"
     ],
     "tags": [
       "重力",
