@@ -32,13 +32,13 @@
     ],
     "edition": "education",
     "verification": {
-      "status": "pending",
-      "gameVersion": null,
-      "verifiedAt": null,
+      "status": "verified",
+      "gameVersion": "Minecraft Education 1.26.33 (1.26.33.0)",
+      "verifiedAt": "2026-12-05",
       "sources": [
-        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+        "https://education.minecraft.net/lessonsupportfiles/Microsoft-Workshop-Logic-Gates.pdf"
       ],
-      "evidence": null
+      "evidence": "docs/DEVICE_RESULT_REVIEW_20261205.md: レバー(140,64,100)、ダスト(141,64,100)(142,64,100)、ランプ(143,64,100)でOFF→ON→OFFを操作。/testforblock照合は消灯→点灯→消灯と報告。独立した画像・動画は未保存。"
     },
     "practicalUse": "部屋の明かりをON/OFFする。"
   }

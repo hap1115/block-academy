@@ -23,3 +23,7 @@ npm run check
 実機確認を依頼する場合は [実機確認要請書](docs/DEVICE_VERIFICATION_REQUEST.md) を渡し、結果は [記録ガイド・Codex引継ぎ](docs/DEVICE_RESULT_GUIDE.md) に沿って報告してください。実機でのPASS判定だけでは問題を自動公開しません。
 
 このサイトは非公式教材であり、Mojang・Microsoftの承認や提携を受けていません。
+# 実機確認の反映
+
+[2026-12-05の実機結果と公開判定](docs/DEVICE_RESULT_REVIEW_20261205.md)に、14問の確認状況、公開した３問の再現条件、次に必要な実験を記録しています。
+

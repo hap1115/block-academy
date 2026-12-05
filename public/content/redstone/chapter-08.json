@@ -23,13 +23,13 @@
     ],
     "edition": "education",
     "verification": {
-      "status": "pending",
-      "gameVersion": null,
-      "verifiedAt": null,
+      "status": "verified",
+      "gameVersion": "Minecraft Education 1.26.33 (1.26.33.0)",
+      "verifiedAt": "2026-12-05",
       "sources": [
-        "https://education.minecraft.net/en-us/lessons/redstone-basics"
+        "https://education.minecraft.net/lessonsupportfiles/Microsoft-Workshop-Logic-Gates.pdf"
       ],
-      "evidence": null
+      "evidence": "docs/DEVICE_RESULT_REVIEW_20261205.md: A(160,64,120)、B(160,64,121)を分岐ダストで共通ランプ(164,64,120)へ接続し、00消灯・01点灯・10点灯・11点灯を各状態で照合した実機報告。独立した画像・動画は未保存。"
     },
     "practicalUse": "複数のスイッチで照明をつける条件を設計する。"
   }

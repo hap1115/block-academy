@@ -1,12 +1,12 @@
 [
   {
     "id": "RED-03-001",
-    "revision": 1,
+    "revision": 2,
     "course": "redstone",
     "chapter": 3,
     "type": "prediction",
     "difficulty": 2,
-    "question": "モデル上のダストを１マス進むたびに強度が１下がるとき、強度15から２マス後は？",
+    "question": "レバーの先の最初のダストを強度15とする。そこから２個先（３個目）のダストの強度は？",
     "options": [
       {
         "id": "1",
@@ -32,15 +32,17 @@
     "correctAnswers": [
       "1"
     ],
-    "explanation": "モデルでは15−1−1=13。実際の接続形状による違いは実機で確認する。",
+    "explanation": "最初のダストを15、次を14、その次を13と数える。一直線の実機配置で各ダストのredstone_signal状態を照合した報告がある。",
     "conditions": [
-      "設問に記した学習用モデルの減衰則を使う"
+      "平坦な支持列上にONのレバーと一直線のダスト３個を接続する",
+      "強度15のダストを起点（０個先）として数える"
     ],
     "tags": [
       "信号強度",
       "モデル"
     ],
     "edition": "education",
+    "image": "assets/diagram-redstone-distance.svg",
     "verification": {
       "status": "pending",
       "gameVersion": null,

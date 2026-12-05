@@ -1,12 +1,12 @@
 [
   {
     "id": "BLOCK-10-001",
-    "revision": 1,
+    "revision": 2,
     "course": "blocks",
     "chapter": 10,
     "type": "single_choice",
     "difficulty": 2,
-    "question": "爆発に強い壁の素材として選びたいブロックは？",
+    "question": "同じ距離のTNT爆発を受けるとき、今回の候補で残ったブロックは？",
     "options": [
       {
         "id": "1",
@@ -32,9 +32,9 @@
     "correctAnswers": [
       "1"
     ],
-    "explanation": "黒曜石は爆発耐性を利用する設計に向く。条件によって破壊の可否は異なる。",
+    "explanation": "Minecraft Education 1.26.33でTNTから３ブロック離して比較した報告では黒曜石が残り、砂・ガラス・羊毛は消えた。別の爆発や距離まで保証する結果ではない。",
     "conditions": [
-      "通常の爆発に耐える壁を想定する"
+      "TNTから同じ座標距離３ブロック・同じ高さ、遮蔽物なしで比較"
     ],
     "tags": [
       "爆発",

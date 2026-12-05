@@ -1,12 +1,12 @@
 [
   {
     "id": "BLOCK-07-001",
-    "revision": 1,
+    "revision": 2,
     "course": "blocks",
     "chapter": 7,
     "type": "location_selection",
     "difficulty": 2,
-    "question": "左右の２地点のうち、着地点をゆっくり落下させる用途でハチミツブロックを置くなら？",
+    "question": "落下中のプレイヤーがハチミツブロックの側面に触れる通路を作るには、左右どちらの壁に置く？",
     "options": [
       {
         "id": "1",
@@ -22,9 +22,9 @@
     "correctAnswers": [
       "1"
     ],
-    "explanation": "ハチミツブロックの側面に接する落下路を想定した模式配置。",
+    "explanation": "図は上から見た模式配置。プレイヤーの落下路に接する左の壁なら側面に触れる。落下速度への効果は追加の実機確認待ち。",
     "conditions": [
-      "落下路の側面に接する位置を選ぶ"
+      "図は上から見た配置で、左と右はハチミツブロックを置く候補位置"
     ],
     "tags": [
       "配置",
@@ -43,9 +43,29 @@
       "height": 4,
       "cells": [
         {
+          "x": 0,
+          "y": 0,
+          "kind": "left_wall"
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "kind": "right_wall"
+        },
+        {
           "x": 1,
           "y": 1,
           "kind": "player"
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "kind": "left_wall"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "right_wall"
         },
         {
           "x": 1,
@@ -53,9 +73,29 @@
           "kind": "fall"
         },
         {
+          "x": 0,
+          "y": 2,
+          "kind": "left_wall"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "right_wall"
+        },
+        {
           "x": 1,
           "y": 3,
           "kind": "fall"
+        },
+        {
+          "x": 0,
+          "y": 3,
+          "kind": "left_wall"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "right_wall"
         }
       ],
       "required": []
